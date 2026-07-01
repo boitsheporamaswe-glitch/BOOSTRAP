@@ -1,0 +1,1060 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>AI Nexus Agency</title>
+
+<!-- Bootstrap CSS -->
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:Arial, sans-serif;
+
+}
+
+/* HERO */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#0d6efd,#6610f2);
+
+    color:white;
+
+}
+
+/* SERVICES */
+
+.service-card{
+
+    transition:.3s;
+
+    border:none;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+/* TESTIMONIALS */
+
+.testimonial-card{
+
+    transition:.3s;
+
+}
+
+.testimonial-card:hover{
+
+    transform:scale(1.03);
+
+}
+
+/* PRICING */
+
+.pricing-card{
+
+    transition:.3s;
+
+}
+
+.pricing-card:hover{
+
+    transform:scale(1.05);
+
+}
+
+.popular{
+
+    border:3px solid #0d6efd;
+
+}
+
+/* CONTACT */
+
+.contact-section{
+
+    background:#f8f9fa;
+
+}
+
+/* FOOTER */
+
+footer{
+
+    background:#212529;
+
+    color:white;
+
+}
+
+/* DARK MODE */
+
+.dark-mode{
+
+    background:#121212;
+
+    color:white;
+
+}
+
+.dark-mode .card{
+
+    background:#1f1f1f;
+
+    color:white;
+
+}
+
+.dark-mode .contact-section{
+
+    background:#1a1a1a;
+
+}
+
+
+/* HERO SECTION */
+
+.hero-section{
+
+    min-height:100vh;
+
+    background:
+
+    linear-gradient(
+
+        rgba(0,0,0,0.65),
+
+        rgba(0,0,0,0.65)
+
+    ),
+
+    url("https://images.unsplash.com/photo-1677442136019-21780ecad995?w=2000");
+
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="#">
+
+AI Nexus
+
+</a>
+
+<button class="navbar-toggler" type="button"
+
+data-bs-toggle="collapse"
+
+data-bs-target="#navbarNav">
+
+<span class="navbar-toggler-icon"></span>
+
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+
+<a class="nav-link" href="#home">Home</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#services">Services</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#testimonials">Testimonials</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#pricing">Pricing</a>
+
+</li>
+
+<li class="nav-item">
+
+<a class="nav-link" href="#contact">Contact</a>
+
+</li>
+
+</ul>
+
+<button id="darkModeBtn"
+
+class="btn btn-outline-light ms-lg-3">
+
+<i class="bi bi-moon-stars"></i>
+
+</button>
+
+</div>
+
+</div>
+
+</nav>
+
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section id="home" class="hero-section text-white d-flex align-items-center">
+
+    <div class="container text-center">
+
+        <span class="badge bg-primary px-3 py-2 mb-3">
+
+            AI-Powered Innovation
+
+        </span>
+
+        <h1 class="display-2 fw-bold">
+
+            Transform Your Business With Artificial Intelligence
+
+        </h1>
+
+        <p class="lead my-4">
+
+            We help businesses automate operations, improve productivity,
+
+            and unlock growth through intelligent AI solutions.
+
+        </p>
+
+        <a href="#contact" class="btn btn-primary btn-lg me-2">
+
+            Get Started
+
+        </a>
+
+        <a href="#services" class="btn btn-outline-light btn-lg">
+
+            Our Services
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+
+
+<!-- ================= SERVICES ================= -->
+
+<section id="services" class="py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">Our Services</h2>
+
+<p>Powerful AI solutions for modern businesses</p>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card service-card h-100 text-center p-3">
+
+<div class="card-body">
+
+<i class="bi bi-robot display-4 text-primary"></i>
+
+<h4 class="mt-3">
+
+AI Automation
+
+</h4>
+
+<p>
+
+Automate repetitive tasks and save time.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card service-card h-100 text-center p-3">
+
+<div class="card-body">
+
+<i class="bi bi-chat-dots display-4 text-primary"></i>
+
+<h4 class="mt-3">
+
+AI Chatbots
+
+</h4>
+
+<p>
+
+24/7 customer support powered by AI.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card service-card h-100 text-center p-3">
+
+<div class="card-body">
+
+<i class="bi bi-bar-chart-line display-4 text-primary"></i>
+
+<h4 class="mt-3">
+
+Analytics
+
+</h4>
+
+<p>
+
+Turn business data into smart decisions.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-6 col-lg-3">
+
+<div class="card service-card h-100 text-center p-3">
+
+<div class="card-body">
+
+<i class="bi bi-lightbulb display-4 text-primary"></i>
+
+<h4 class="mt-3">
+
+AI Consulting
+
+</h4>
+
+<p>
+
+Expert guidance for AI implementation.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="container py-5">
+
+  <div class="text-center mb-5">
+
+    <h2 class="fw-bold">Business Progress Overview</h2>
+
+    <p class="text-muted">Real-time performance of AI Nexus Agency</p>
+
+  </div>
+
+  <div class="row g-4">
+
+    <!-- Growth -->
+
+    <div class="col-md-3">
+
+      <div class="card shadow p-3 text-center">
+
+        <h6 class="text-muted">Client Growth</h6>
+
+        <h2 class="fw-bold text-primary">+68%</h2>
+
+        <p class="small text-success">↑ Increasing steadily</p>
+
+      </div>
+
+    </div>
+
+    <!-- Revenue -->
+
+    <div class="col-md-3">
+
+      <div class="card shadow p-3 text-center">
+
+        <h6 class="text-muted">Monthly Revenue</h6>
+
+        <h2 class="fw-bold text-success">$128K</h2>
+
+        <p class="small text-success">↑ 24% this month</p>
+
+      </div>
+
+    </div>
+
+    <!-- Automation -->
+
+    <div class="col-md-3">
+
+      <div class="card shadow p-3 text-center">
+
+        <h6 class="text-muted">Processes Automated</h6>
+
+        <h2 class="fw-bold text-info">1,240</h2>
+
+        <p class="small text-primary">AI systems active</p>
+
+      </div>
+
+    </div>
+
+    <!-- Satisfaction -->
+
+    <div class="col-md-3">
+
+      <div class="card shadow p-3 text-center">
+
+        <h6 class="text-muted">Client Satisfaction</h6>
+
+        <h2 class="fw-bold text-warning">94%</h2>
+
+        <p class="small text-success">Excellent rating</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+
+<section id="testimonials" class="bg-light py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+<h2 class="fw-bold">Testimonials</h2>
+
+</div>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+
+<div class="card testimonial-card h-100">
+
+<div class="card-body">
+
+<h5>⭐⭐⭐⭐⭐</h5>
+
+<p>
+
+AI Nexus reduced our support costs by 45%.
+
+</p>
+
+<strong>Sarah Johnson</strong>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card testimonial-card h-100">
+
+<div class="card-body">
+
+<h5>⭐⭐⭐⭐⭐</h5>
+
+<p>
+
+Outstanding automation solutions.
+
+</p>
+
+<strong>Michael Brown</strong>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="col-md-4">
+
+<div class="card testimonial-card h-100">
+
+<div class="card-body">
+
+<h5>⭐⭐⭐⭐⭐</h5>
+
+<p>
+
+Our productivity doubled within months.
+
+</p>
+
+<strong>Jessica Smith</strong>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= PRICING ================= -->
+
+<section id="pricing" class="py-5 bg-light">
+
+  <div class="container">
+
+    <!-- Header -->
+
+    <div class="text-center mb-5">
+
+      <h2 class="fw-bold">Pricing Plans</h2>
+
+      <p class="text-muted">Choose the plan that fits your business needs</p>
+
+    </div>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- Starter -->
+
+      <div class="col-md-4">
+
+        <div class="card border-0 shadow-sm h-100 text-center p-4">
+
+          <h5 class="text-muted">Starter</h5>
+
+          <h1 class="fw-bold">$49</h1>
+
+          <p class="text-muted">per month</p>
+
+          <hr>
+
+          <ul class="list-unstyled mb-4">
+
+            <li>✔ Basic AI Tools</li>
+
+            <li>✔ Email Support</li>
+
+            <li>✔ Limited Automation</li>
+
+            <li>✔ Standard Analytics</li>
+
+          </ul>
+
+          <a href="#contact" class="btn btn-outline-primary w-100">
+
+            Get Started
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- Pro (Highlighted) -->
+
+      <div class="col-md-4">
+
+        <div class="card border-primary shadow-lg h-100 text-center p-4 position-relative">
+
+          <!-- Badge -->
+
+          <span class="badge bg-primary position-absolute top-0 start-50 translate-middle px-3 py-2">
+
+            Most Popular
+
+          </span>
+
+          <h5 class="text-primary mt-3">Pro</h5>
+
+          <h1 class="fw-bold">$99</h1>
+
+          <p class="text-muted">per month</p>
+
+          <hr>
+
+          <ul class="list-unstyled mb-4">
+
+            <li>✔ Advanced AI Automation</li>
+
+            <li>✔ Priority Support</li>
+
+            <li>✔ Smart Analytics Dashboard</li>
+
+            <li>✔ Faster Processing</li>
+
+          </ul>
+
+          <a href="#contact" class="btn btn-primary w-100">
+
+            Choose Pro
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- Enterprise -->
+
+      <div class="col-md-4">
+
+        <div class="card border-0 shadow-sm h-100 text-center p-4">
+
+          <h5 class="text-muted">Enterprise</h5>
+
+          <h1 class="fw-bold">Custom</h1>
+
+          <p class="text-muted">tailored pricing</p>
+
+          <hr>
+
+          <ul class="list-unstyled mb-4">
+
+            <li>✔ Full AI Integration</li>
+
+            <li>✔ Dedicated Support Team</li>
+
+            <li>✔ Custom Development</li>
+
+            <li>✔ Enterprise Security</li>
+
+          </ul>
+
+          <a href="#contact" class="btn btn-outline-dark w-100">
+
+            Contact Sales
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="contact-section py-5">
+
+<div class="container">
+
+<div class="text-center mb-5">
+
+    <h2 class="fw-bold">Contact Us</h2>
+
+    <p class="text-muted">
+
+        Ready to transform your business with AI? Get in touch today.
+
+    </p>
+
+</div>
+
+<div class="row g-4">
+
+    <!-- Contact Information -->
+
+    <div class="col-lg-5">
+
+        <div class="card shadow border-0 h-100">
+
+            <div class="card-body">
+
+                <h3 class="mb-4">Get In Touch</h3>
+
+                <p>
+
+                    Our team is available to answer your questions and help
+
+                    you find the best AI solutions for your business.
+
+                </p>
+
+                <hr>
+
+                <p>
+
+                    <i class="bi bi-telephone-fill text-primary"></i>
+
+                    <strong> Phone:</strong><br>
+
+                    +27 11 555 1234
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-envelope-fill text-primary"></i>
+
+                    <strong> Email:</strong><br>
+
+                    info@ainexusagency.com
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-geo-alt-fill text-primary"></i>
+
+                    <strong> Address:</strong><br>
+
+                    101 Innovation Drive<br>
+
+                    Sandton, Johannesburg<br>
+
+                    South Africa
+
+                </p>
+
+                <p>
+
+                    <i class="bi bi-clock-fill text-primary"></i>
+
+                    <strong> Business Hours:</strong><br>
+
+                    Monday - Friday<br>
+
+                    08:00 AM - 05:00 PM
+
+                </p>
+
+                <hr>
+
+                <h5>Follow Us</h5>
+
+                <a href="#" class="me-3 fs-4 text-primary">
+
+                    <i class="bi bi-facebook"></i>
+
+                </a>
+
+                <a href="#" class="me-3 fs-4 text-primary">
+
+                    <i class="bi bi-instagram"></i>
+
+                </a>
+
+                <a href="#" class="me-3 fs-4 text-primary">
+
+                    <i class="bi bi-linkedin"></i>
+
+                </a>
+
+                <a href="#" class="fs-4 text-primary">
+
+                    <i class="bi bi-twitter-x"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Contact Form -->
+
+    <div class="col-lg-7">
+
+        <div class="card shadow border-0">
+
+            <div class="card-body p-4">
+
+                <form>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+
+                            <input
+
+                            type="text"
+
+                            class="form-control"
+
+                            placeholder="Full Name"
+
+                            required>
+
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+
+                            <input
+
+                            type="email"
+
+                            class="form-control"
+
+                            placeholder="Email Address"
+
+                            required>
+
+                        </div>
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <input
+
+                        type="text"
+
+                        class="form-control"
+
+                        placeholder="Company Name">
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <input
+
+                        type="tel"
+
+                        class="form-control"
+
+                        placeholder="Phone Number">
+
+                    </div>
+
+                    <div class="mb-3">
+
+                        <textarea
+
+                        class="form-control"
+
+                        rows="5"
+
+                        placeholder="Tell us about your project..."
+
+                        required></textarea>
+
+                    </div>
+
+                    <button
+
+                    type="submit"
+
+                    class="btn btn-primary btn-lg">
+
+                        Send Message
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Live Map -->
+
+<div class="row mt-5">
+
+    <div class="col-12">
+
+        <div class="card shadow border-0">
+
+            <div class="card-body p-0">
+
+                <iframe
+
+                src="https://maps.google.com/maps?q=Sandton%20Johannesburg&t=&z=13&ie=UTF8&iwloc=&output=embed"
+
+                width="100%"
+
+                height="400"
+
+                style="border:0;"
+
+                allowfullscreen=""
+
+                loading="lazy">
+
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="py-4">
+
+<div class="container text-center">
+
+<h4>AI Nexus Agency</h4>
+
+<p>
+
+Building smarter businesses through AI.
+
+</p>
+
+<div class="mb-3">
+
+<i class="bi bi-facebook fs-4 me-3"></i>
+
+<i class="bi bi-instagram fs-4 me-3"></i>
+
+<i class="bi bi-linkedin fs-4"></i>
+
+</div>
+
+<p class="mb-0">
+
+© 2026 AI Nexus Agency. All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+// Dark Mode Toggle
+
+const darkBtn = document.getElementById("darkModeBtn");
+
+darkBtn.addEventListener("click", () => {
+
+    document.body.classList.toggle("dark-mode");
+
+});
+
+
+</script>
+
+</body>
+
+</html>
